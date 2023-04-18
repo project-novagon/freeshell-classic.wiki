@@ -1,3 +1,4 @@
+## ABOUT
 **Plugins** are a way to use programs in freeshell.
 a good example is "figlet".
 
